@@ -1,0 +1,7 @@
+# cjk-cardkit —— 中文文字卡排版
+#
+# 零运行时依赖：只用 node: 内置模块，排版在纯 JS 里算，PNG 靠本机 Chrome 截。
+- insert:
+    - id: cjk-cardkit
+      name: cjk-cardkit
+      config: {}

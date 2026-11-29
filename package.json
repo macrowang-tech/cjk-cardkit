@@ -1,0 +1,46 @@
+{
+  "name": "cjk-cardkit",
+  "version": "0.2.0",
+  "description": "中文文字卡排版：均衡折行、行首禁则、字号自适应、缩图可读性检查。输出 SVG / PNG，零运行时依赖。",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "cjk",
+    "chinese",
+    "typography",
+    "text-layout",
+    "line-breaking",
+    "svg"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CHANGE_ME/cjk-cardkit.git"
+  },
+  "license": "MIT"
+}
