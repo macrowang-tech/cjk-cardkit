@@ -40,7 +40,8 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/CHANGE_ME/cjk-cardkit.git"
+    "url": "git+https://github.com/macrowang-tech/cjk-cardkit.git"
   },
+  "homepage": "https://github.com/macrowang-tech/cjk-cardkit#readme",
   "license": "MIT"
 }

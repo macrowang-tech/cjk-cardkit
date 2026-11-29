@@ -41,12 +41,20 @@
 ## 安装
 
 ```bash
-dsh plugin --profile <你的 profile> add <本仓库>
+dsh plugin --profile <你的 profile> add github:macrowang-tech/cjk-cardkit
 ```
 
-`<本仓库>` 可以是本地路径、`github:用户名/cjk-cardkit`、或发布到 npm 后的包名。
+指定版本：
 
-也可以在 DSH 的**插件管理**界面里，安装 bundle 时填同一个 spec。
+```bash
+dsh plugin --profile desktop add github:macrowang-tech/cjk-cardkit#v0.2.0
+```
+
+也可以在 DSH 的**插件管理**界面里，安装 bundle 时填同一个 spec：
+
+```
+github:macrowang-tech/cjk-cardkit
+```
 
 装完重启 DSH（客户端的界面代码只在启动时加载）。
 
